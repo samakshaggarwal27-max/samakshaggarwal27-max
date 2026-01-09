@@ -6,7 +6,7 @@ I’m an engineering undergraduate with a strong interest in core finance, equit
 
 📊 Discounted Cash Flow (DCF) Models (beginner to intermediate level)
 
-🏗️ Sector-based Equity Analysis (e.g., Iron & Steel custom stock index)
+🏗️ Sector-based Equity Analysis (Iron & Steel custom stock index)
 
 📈 Company Valuation & Financial Statement Analysis
 
